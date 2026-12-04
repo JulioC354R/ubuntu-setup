@@ -276,6 +276,11 @@ no 1.6 do 26.04). Os nomes dos perfis não mudam, então a regra do WirePlumber 
 valendo. Com o fone conectado, a etapa reaplica o udev e reinicia o WirePlumber (o áudio para por ~2 s).
 **Motivo:** pedido do usuário: escolher a saída analógica por engano voltava o defeito de "só um lado".
 
+## 026 · 2026-12-04 · XON/XOFF desligado no zsh
+O `config/zsh/zshrc` roda `stty -ixon` em sessões interativas com terminal. O `Ctrl+S` deixa de pausar a saída
+(e o `Ctrl+Q` de retomar) e passa a chegar ao zsh, que já o liga à busca para frente no histórico.
+**Motivo:** pedido do usuário: o `Ctrl+S` congelava o terminal em vez de pesquisar os comandos.
+
 ---
 
 ## Em aberto

@@ -36,7 +36,7 @@ cd ubuntu-setup && ./install.sh
 |---|---|
 | Base | teclado US Internacional com cedilha + ABNT2 (Super+Espaço alterna), reparo do dpkg, índice do apt, curl/wget/jq, git, build-essential, zip, `~/.local/bin` no PATH |
 | Git e SSH | branch padrão `main` do Git, chave SSH ed25519 |
-| Terminal | btop, GitHub CLI, Kitty ([atalhos](docs/kitty-atalhos.md): splits, tabs, grupos, opacidade 85%) + zsh + Oh My Zsh (plugins) + Oh My Posh (tema if_tea), fonte Meslo Nerd Font |
+| Terminal | btop, GitHub CLI, Kitty ([atalhos](docs/kitty-atalhos.md): splits, tabs, grupos, opacidade 85%) + zsh + Oh My Zsh (plugins) + Oh My Posh (tema if_tea), `Ctrl+S` liberado para o zsh (XON/XOFF desligado), fonte Meslo Nerd Font |
 | Desenvolvimento | Python 3 (venv, pip, pipx), Go, nvm + Node LTS, Bun, Rust, Docker + Compose (logs limitados a 10m × 3 por container), Claude Code |
 | Infraestrutura | Terraform, tflint, kubectl, Helm, kustomize, kind, Azure CLI, AWS CLI |
 | Aplicativos | Google Chrome, VS Code, Obsidian, Claude Desktop, OBS Studio, RustDesk, GParted, DBeaver |

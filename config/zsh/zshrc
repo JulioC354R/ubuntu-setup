@@ -31,6 +31,9 @@ source "$ZSH/oh-my-zsh.sh"
 # Desliga o menu nativo do zsh para o fzf-tab cuidar de todas as completions (recomendação do fzf-tab)
 zstyle ':completion:*' menu no
 
+# Desliga o controle de fluxo XON/XOFF: Ctrl+S chega ao zsh em vez de congelar o terminal
+[[ -t 0 ]] && stty -ixon
+
 [[ -f "$HOME/.zshrc.local" ]] && source "$HOME/.zshrc.local"
 
 eval "$(oh-my-posh init zsh --config ~/.config/oh-my-posh/if_tea.omp.json)"
