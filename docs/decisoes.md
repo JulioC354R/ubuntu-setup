@@ -281,6 +281,11 @@ O `config/zsh/zshrc` roda `stty -ixon` em sessões interativas com terminal. O `
 (e o `Ctrl+Q` de retomar) e passa a chegar ao zsh, que já o liga à busca para frente no histórico.
 **Motivo:** pedido do usuário: o `Ctrl+S` congelava o terminal em vez de pesquisar os comandos.
 
+## 027 · 2026-12-06 · Instalação do pre-commit
+O módulo `22-git.sh` instala o `pre-commit` (framework de hooks de Git) pelo apt do Ubuntu. Não ativa hooks em
+nenhum repositório: cada projeto roda `pre-commit install`. O hook próprio deste repo (`.githooks`) segue igual.
+**Motivo:** pedido do usuário.
+
 ---
 
 ## Em aberto
