@@ -21,6 +21,9 @@ GNOME_EXT_DIR="${XDG_DATA_HOME:-$HOME/.local/share}/gnome-shell/extensions"
 # Ferramentas para ajustar o GNOME à mão (apt do Ubuntu)
 GNOME_TOOLS=(gnome-tweaks gnome-shell-extension-manager dconf-editor)
 
+# Typelib do GTop: sem ele o Vitals mostra "No data" na parte de armazenamento
+GNOME_EXT_DEPS=(gir1.2-gtop-2.0)
+
 gnome_shell_major() { gnome-shell --version | grep -oE '[0-9]+' | head -n1; }
 
 check_gnome_ext() { [[ -f "$GNOME_EXT_DIR/$1/metadata.json" ]]; }
@@ -61,6 +64,8 @@ step_version_validation() {
 plan_section "Extensões do GNOME"
 plan_step --check "pkg_installed ${GNOME_TOOLS[*]}" "Ajustes, Gerenciador de Extensões e dconf-editor" \
   apt_install "${GNOME_TOOLS[@]}"
+plan_step --check "pkg_installed ${GNOME_EXT_DEPS[*]}" "Dependências das extensões (GTop)" \
+  apt_install "${GNOME_EXT_DEPS[@]}"
 for __e in "${GNOME_EXTENSIONS[@]}"; do
   plan_step --check "check_gnome_ext ${__e%%|*}" "${__e#*|}" step_gnome_ext "${__e%%|*}"
 done

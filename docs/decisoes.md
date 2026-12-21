@@ -288,6 +288,11 @@ nenhum repositório: cada projeto roda `pre-commit install`. O hook próprio des
 
 ---
 
+## 028 · 2026-12-21 · Dependência do Vitals (armazenamento)
+O setup instala `gir1.2-gtop-2.0` junto das extensões. Depois de instalar, é preciso sair da sessão e entrar
+de novo para o GNOME Shell carregar o typelib.
+**Motivo:** sem o pacote, o Vitals mostrava "No data" na parte de armazenamento.
+
 ## Em aberto
 - Gerenciador de dotfiles (chezmoi, Stow ou só `install_file`)?
 - Shell (bash/zsh), editor e perfis (`minimal`, `dev`, `desktop`)?

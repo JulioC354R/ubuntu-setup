@@ -41,7 +41,7 @@ cd ubuntu-setup && ./install.sh
 | Infraestrutura | Terraform, tflint, kubectl, Helm, kustomize, kind, Azure CLI, AWS CLI |
 | Aplicativos | Google Chrome, VS Code, Obsidian, Claude Desktop, OBS Studio, RustDesk, GParted, DBeaver |
 | Áudio | fone **Fuxi-H3** (receptor USB): perfil "Digital Stereo (IEC958) + Mono Input" volume interno em 100% ao conectar e a "Saída analógica" (bugada) escondida (corrige "sem som" e "só um lado") |
-| Extensões do GNOME | Ajustes (Tweaks), Gerenciador de Extensões, dconf-editor; Blur my Shell, Vitals, Caffeine, Lilypad, Bluetooth Battery Meter, Open Bar + configs |
+| Extensões do GNOME | Ajustes (Tweaks), Gerenciador de Extensões, dconf-editor; Blur my Shell, Vitals, Caffeine, Lilypad, Bluetooth Battery Meter, Open Bar + configs; `gir1.2-gtop-2.0` (armazenamento no Vitals) |
 | Aparência | fastfetch, ícones Papirus-Dark, cursor [Windows 11 Concept](assets/cursors/CREDITS.md) by jepriCreations (dark) |
 
 Mudou algo nas extensões? `scripts/export-gnome.sh` atualiza `config/gnome/extensions.ini` (revise o diff).
