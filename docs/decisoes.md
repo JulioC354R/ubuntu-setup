@@ -286,6 +286,12 @@ O módulo `22-git.sh` instala o `pre-commit` (framework de hooks de Git) pelo ap
 nenhum repositório: cada projeto roda `pre-commit install`. O hook próprio deste repo (`.githooks`) segue igual.
 **Motivo:** pedido do usuário.
 
+## 028 · 2026-12-17 · Ctrl+S pesquisa comandos antigos no zsh
+O `config/zsh/zshrc` liga o `Ctrl+S` a `history-incremental-search-backward`, a mesma busca do `Ctrl+R`. A busca
+para frente continua em `Ctrl+X` seguido de `s`. Complementa a decisão 026: o `stty -ixon` segue necessário.
+**Motivo:** pedido do usuário: no prompt novo não há nada mais recente no histórico, então a busca para frente
+(padrão do zsh) sempre falhava com `failing fwd-i-search`.
+
 ---
 
 ## 028 · 2026-12-21 · Dependência do Vitals (armazenamento)

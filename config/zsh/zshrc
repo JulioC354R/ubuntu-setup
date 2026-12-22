@@ -33,6 +33,8 @@ zstyle ':completion:*' menu no
 
 # Desliga o controle de fluxo XON/XOFF: Ctrl+S chega ao zsh em vez de congelar o terminal
 [[ -t 0 ]] && stty -ixon
+# Ctrl+S pesquisa comandos antigos no histórico, igual ao Ctrl+R (o padrão do zsh busca para frente e falha no prompt novo)
+bindkey '^S' history-incremental-search-backward
 
 [[ -f "$HOME/.zshrc.local" ]] && source "$HOME/.zshrc.local"
 
