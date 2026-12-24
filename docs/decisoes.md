@@ -299,6 +299,14 @@ O setup instala `gir1.2-gtop-2.0` junto das extensões. Depois de instalar, é p
 de novo para o GNOME Shell carregar o typelib.
 **Motivo:** sem o pacote, o Vitals mostrava "No data" na parte de armazenamento.
 
+## 029 · 2026-12-23 · GPU no Vitals
+O Vitals mostra a GPU (`show-gpu=true`) e o uso dela fica fixado no painel, entre o processador e a temperatura.
+O item fixado (`_gpu#1_usage_`) é o das placas lidas pelo sistema (ex.: AMD); com `nvidia-smi` o Vitals usa outro
+nome de sensor.
+**Motivo:** pedido do usuário: acompanhar o uso da GPU junto do resto do computador.
+
+---
+
 ## Em aberto
 - Gerenciador de dotfiles (chezmoi, Stow ou só `install_file`)?
 - Shell (bash/zsh), editor e perfis (`minimal`, `dev`, `desktop`)?
